@@ -1,0 +1,336 @@
+{
+  "schema_version": "1.0",
+  "repository": "ha-vertical-blinds-card",
+  "identity": {
+    "description": "A custom Lovelace card for Home Assistant that displays vertical blinds with a visual representation of their open/closed state.",
+    "default_branch": "main",
+    "languages": {
+      "TypeScript": 6,
+      "JavaScript": 2
+    },
+    "topics": [],
+    "licence": "MIT License",
+    "file_count": 22
+  },
+  "start_here": {
+    "readme": "README.md",
+    "agents_md": "AGENTS.md",
+    "entry_points": [],
+    "decision_records": [],
+    "build_config": [
+      "hacs.json",
+      "package.json",
+      "tsconfig.json"
+    ],
+    "source_roots": [
+      "src",
+      "dist",
+      "."
+    ]
+  },
+  "documentation": [
+    {
+      "path": ".github/copilot-instructions.md",
+      "title": "Copilot instructions — ha-vertical-blinds-card",
+      "lines": 32,
+      "headings": [
+        {
+          "level": 2,
+          "text": "What this repo is",
+          "anchor": "what-this-repo-is"
+        },
+        {
+          "level": 2,
+          "text": "Repo shape",
+          "anchor": "repo-shape"
+        },
+        {
+          "level": 2,
+          "text": "Conventions",
+          "anchor": "conventions"
+        },
+        {
+          "level": 2,
+          "text": "Never",
+          "anchor": "never"
+        }
+      ]
+    },
+    {
+      "path": "README.md",
+      "title": "Vertical Blinds Card for Home Assistant",
+      "lines": 267,
+      "headings": [
+        {
+          "level": 2,
+          "text": "Features",
+          "anchor": "features"
+        },
+        {
+          "level": 2,
+          "text": "Installation",
+          "anchor": "installation"
+        },
+        {
+          "level": 3,
+          "text": "HACS (Recommended)",
+          "anchor": "hacs-recommended"
+        },
+        {
+          "level": 3,
+          "text": "Manual Installation",
+          "anchor": "manual-installation"
+        },
+        {
+          "level": 2,
+          "text": "Configuration",
+          "anchor": "configuration"
+        },
+        {
+          "level": 3,
+          "text": "Visual Editor",
+          "anchor": "visual-editor"
+        },
+        {
+          "level": 3,
+          "text": "YAML Configuration",
+          "anchor": "yaml-configuration"
+        },
+        {
+          "level": 3,
+          "text": "Configuration Options",
+          "anchor": "configuration-options"
+        },
+        {
+          "level": 3,
+          "text": "Action Options",
+          "anchor": "action-options"
+        },
+        {
+          "level": 2,
+          "text": "Examples",
+          "anchor": "examples"
+        },
+        {
+          "level": 3,
+          "text": "Basic Configuration",
+          "anchor": "basic-configuration"
+        },
+        {
+          "level": 3,
+          "text": "Full Configuration",
+          "anchor": "full-configuration"
+        },
+        {
+          "level": 3,
+          "text": "Hide Name Only",
+          "anchor": "hide-name-only"
+        },
+        {
+          "level": 3,
+          "text": "Hide State Only",
+          "anchor": "hide-state-only"
+        },
+        {
+          "level": 3,
+          "text": "Minimal Display (Hide Both)",
+          "anchor": "minimal-display-hide-both"
+        },
+        {
+          "level": 3,
+          "text": "White Blinds",
+          "anchor": "white-blinds"
+        },
+        {
+          "level": 3,
+          "text": "Beige Blinds",
+          "anchor": "beige-blinds"
+        },
+        {
+          "level": 2,
+          "text": "How It Works",
+          "anchor": "how-it-works"
+        },
+        {
+          "level": 3,
+          "text": "Preview Mode",
+          "anchor": "preview-mode"
+        },
+        {
+          "level": 2,
+          "text": "Development",
+          "anchor": "development"
+        },
+        {
+          "level": 3,
+          "text": "Prerequisites",
+          "anchor": "prerequisites"
+        },
+        {
+          "level": 3,
+          "text": "Building",
+          "anchor": "building"
+        },
+        {
+          "level": 3,
+          "text": "Watch Mode",
+          "anchor": "watch-mode"
+        },
+        {
+          "level": 2,
+          "text": "Recent Updates",
+          "anchor": "recent-updates"
+        },
+        {
+          "level": 3,
+          "text": "v0.2.1 (June 2026)",
+          "anchor": "v021-june-2026"
+        },
+        {
+          "level": 3,
+          "text": "v0.1.0 (February 2026)",
+          "anchor": "v010-february-2026"
+        },
+        {
+          "level": 2,
+          "text": "Contributing",
+          "anchor": "contributing"
+        },
+        {
+          "level": 2,
+          "text": "License",
+          "anchor": "license"
+        },
+        {
+          "level": 2,
+          "text": "Support",
+          "anchor": "support"
+        },
+        {
+          "level": 2,
+          "text": "Credits",
+          "anchor": "credits"
+        }
+      ]
+    }
+  ],
+  "code": {
+    "source_roots": [
+      "src",
+      "dist",
+      "."
+    ],
+    "symbol_source": "repomix (tree-sitter signatures)",
+    "routes": [],
+    "files": [
+      {
+        "path": "dist/types/types.d.ts",
+        "symbols": [
+          {
+            "kind": "interface",
+            "name": "VerticalBlindsCardConfig",
+            "parent": "",
+            "signature": "export interface VerticalBlindsCardConfig"
+          },
+          {
+            "kind": "interface",
+            "name": "ActionConfig",
+            "parent": "",
+            "signature": "export interface ActionConfig"
+          },
+          {
+            "kind": "interface",
+            "name": "CoverEntityState",
+            "parent": "",
+            "signature": "export interface CoverEntityState"
+          }
+        ]
+      },
+      {
+        "path": "dist/vertical-blinds-card.js",
+        "symbols": [
+          {
+            "kind": "function",
+            "name": "t",
+            "parent": "",
+            "signature": "function t(t,e,i,s){var o,n=arguments.length,r=n<3?e:null===s?s=Object.getOwnPropertyDescriptor(e,i):s;if(\"object\"==typeof Reflect&&\"function\"==typeof Reflec..."
+          }
+        ]
+      },
+      {
+        "path": "src/editor.ts",
+        "symbols": [
+          {
+            "kind": "class",
+            "name": "VerticalBlindsCardEditor",
+            "parent": "",
+            "signature": "export class VerticalBlindsCardEditor extends LitElement implements LovelaceCardEditor"
+          },
+          {
+            "kind": "interface",
+            "name": "HTMLElementTagNameMap",
+            "parent": "",
+            "signature": "interface HTMLElementTagNameMap"
+          }
+        ]
+      },
+      {
+        "path": "src/types.ts",
+        "symbols": [
+          {
+            "kind": "interface",
+            "name": "VerticalBlindsCardConfig",
+            "parent": "",
+            "signature": "export interface VerticalBlindsCardConfig"
+          },
+          {
+            "kind": "interface",
+            "name": "ActionConfig",
+            "parent": "",
+            "signature": "export interface ActionConfig"
+          },
+          {
+            "kind": "interface",
+            "name": "CoverEntityState",
+            "parent": "",
+            "signature": "export interface CoverEntityState"
+          }
+        ]
+      },
+      {
+        "path": "src/vertical-blinds-card.ts",
+        "symbols": [
+          {
+            "kind": "class",
+            "name": "VerticalBlindsCard",
+            "parent": "",
+            "signature": "export class VerticalBlindsCard extends LitElement"
+          },
+          {
+            "kind": "interface",
+            "name": "HTMLElementTagNameMap",
+            "parent": "",
+            "signature": "interface HTMLElementTagNameMap"
+          }
+        ]
+      }
+    ]
+  },
+  "tests": [],
+  "operations": [
+    ".github/workflows/build.yml",
+    ".github/workflows/validate.yml"
+  ],
+  "limitations": {
+    "unparsed_languages": [],
+    "excluded_dirs": [],
+    "code_map_truncated": false,
+    "code_map_symbols_capped": false,
+    "tracked_files_only": true
+  },
+  "generated": {
+    "source_commit": "4c66e05b71c542449c91b2e0b8418571a8657849",
+    "content_hash": "e703bcbd04db036b",
+    "generator": "navgen"
+  }
+}
